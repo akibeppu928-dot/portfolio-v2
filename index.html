@@ -193,6 +193,12 @@
   .can-more{margin-top:20px}
   .can-more .link{font-size:13px;font-weight:700;color:var(--gold-strong);text-decoration:none}
   @media(max-width:860px){.can li{grid-template-columns:1fr}}
+  .ask{max-width:560px;margin:0 auto 32px;text-align:left;border:1px solid var(--line);border-radius:14px;padding:20px 24px;background:rgba(19,42,32,.55)}
+  .ask-t{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--gold);margin-bottom:8px}
+  .ask ul{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:4px}
+  .ask li{font-size:14.5px;color:var(--text);line-height:1.8;padding-left:18px;position:relative}
+  .ask li::before{content:"";position:absolute;left:2px;top:.85em;width:6px;height:6px;border-radius:50%;background:var(--green)}
+  .ask-n{font-size:12.5px;color:var(--text-soft);line-height:1.8;margin:0}
   @media(max-height:880px){.scroll-hint{display:none}}
   @media(prefers-reduced-motion:reduce){
     *,*::before,*::after{animation:none!important;transition:none!important}
@@ -372,6 +378,15 @@
       <div class="eyebrow rv">05 — CONTACT</div>
       <h2 class="title rv"><span class="ph">まずは、</span><span class="ph">お困りごとを</span><br><span class="ph">聞かせてください。</span></h2>
       <p class="sub rv">「これ、自動化できる？」くらいのご相談で大丈夫です。フォーム、X、クラウドワークスのメッセージのどれからでも、お気軽にどうぞ。</p>
+      <div class="ask rv">
+        <p class="ask-t">最初のご相談で、わかる範囲で教えてください</p>
+        <ul>
+          <li><span class="ph">お困りごと</span><span class="ph">(何に時間がかかるか)</span></li>
+          <li><span class="ph">いまのやり方</span><span class="ph">(手作業・Excelなど)</span></li>
+          <li><span class="ph">使っているソフト・</span><span class="ph">データの形式</span></li>
+        </ul>
+        <p class="ask-n">分からない部分は、そのままで大丈夫です。ご連絡には24時間以内にお返事します。</p>
+      </div>
       <div class="btns rv">
         <a class="btn primary" href="https://docs.google.com/forms/d/e/1FAIpQLSe0GBw4_DSecUWhhtIVruFeaU_rrH8eiWAf5Bs4Mc8uorG5_w/viewform" target="_blank" rel="noopener">フォームで相談する →</a>
         <a class="btn ghost" href="https://x.com/aki_fukugyo55" target="_blank" rel="noopener">Xで相談する(DM) →</a>
