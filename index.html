@@ -186,6 +186,13 @@
     .work.feat .thumb{grid-column:auto}
     .hero-facts b{font-size:22px}
   }
+  .can{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line)}
+  .can li{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:4px 24px;padding:16px 4px;border-bottom:1px solid var(--line);align-items:baseline}
+  .can b{font-family:'Shippori Mincho',serif;font-size:17px;color:var(--text)}
+  .can span{font-size:14px;color:var(--text-soft);line-height:1.8}
+  .can-more{margin-top:20px}
+  .can-more .link{font-size:13px;font-weight:700;color:var(--gold-strong);text-decoration:none}
+  @media(max-width:860px){.can li{grid-template-columns:1fr}}
   @media(prefers-reduced-motion:reduce){
     *,*::before,*::after{animation:none!important;transition:none!important}
     .rv{opacity:1;transform:none}
@@ -299,16 +306,15 @@
       <div class="eyebrow rv">02 — SKILLS</div>
       <h2 class="title rv">できること。</h2>
       <p class="sub rv">小さく始めて、確実に動くものをお渡しします。</p>
-      <ul class="chips rv" aria-label="使っている道具"><li>Claude Code</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub</li><li>Vercel</li></ul>
-      <div class="grid g3">
-        <article class="card rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg></span><h3>業務の自動化</h3><p>受注CSV(Excelから保存したものも可)から、集計・転記・リスト作成などの繰り返し作業を自動化します。ブラウザで動くツールとしてお渡しします。</p><a class="link" href="#work-shipping">サンプルを見る →</a></article>
-        <article class="card rv" style="--d:.1s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg></span><h3><span class="ph">物流向け</span><span class="ph">簡易ツール</span></h3><p>在庫・発注・出荷管理など、現場で使う小規模ツールをヒアリングから設計します。</p><a class="link" href="#work-stock">制作物を見る →</a></article>
-        <article class="card rv" style="--d:.2s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></span><h3><span class="ph">Webサイト・</span><span class="ph">LP制作</span></h3><p>Claude Codeでランディングページやプロフィールサイトを制作し、GitHub＋Vercelで公開まで対応します。</p><a class="link" href="#work-web">制作物を見る →</a></article>
-      </div>
-      <article class="card rv" style="margin-top:20px">
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.2 8 8 9 4.8-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>AIの使い方</h3>
-        <p>Claudeを日常的に使っています。AIの出力はそのまま納品せず、必ず動作確認と内容の検証をしてからお渡しします。APIキーなどの情報管理にも注意して進めます。</p>
-      </article>
+      <ul class="chips rv" aria-label="使っている道具"><li>Claude Code</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Next.js</li><li>API連携</li><li>GitHub</li><li>Vercel</li></ul>
+      <ul class="can rv">
+        <li><b>業務の自動化</b><span>受注CSVなどの集計・転記・リスト作成を、ブラウザで動くツールにします。</span></li>
+        <li><b>物流向けの簡易ツール</b><span>在庫・発注・出荷管理など、現場の小さなツールを、ヒアリングから設計します。</span></li>
+        <li><b>AI・API連携</b><span>音声の文字起こしや、画像の保存など、外部サービスと組み合わせたツールを作ります。</span></li>
+        <li><b>Webサイト・LP制作</b><span>ページを作り、GitHub＋Vercelで公開まで対応します。</span></li>
+        <li><b>AIの使い方</b><span>AIの出力はそのまま納品せず、動作確認と内容の検証をしてからお渡しします。APIキーの管理にも注意します。</span></li>
+      </ul>
+      <p class="can-more rv"><a class="link" href="#works">制作物を見る →</a></p>
     </div>
   </section>
 
